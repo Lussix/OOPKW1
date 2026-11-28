@@ -19,10 +19,7 @@ namespace OOPKW1
             switch (taskNumber)
             {
                 case 1: Task1.Run(); break;
-                case 2: Task2.Run(); break;
-                case 3: Task3.Run(); break;
-
-                case 10: Task10.Run(); break;
+               
                 default:
                     Console.WriteLine("Немає такого завдання.");
                     break;
