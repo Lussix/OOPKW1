@@ -25,6 +25,7 @@ namespace OOPKW1
                 case 5: Task5.Run(); break;
                 case 6: Task6.Run(); break;
                 case 7: Task7.Run(); break;
+                case 8: Task8.Run(); break;
                 default:
                     Console.WriteLine("Немає такого завдання.");
                     break;
